@@ -1,0 +1,7 @@
+__pycache__/
+results/
+datasets/
+yolov8n.pt
+.DS_Store
+runs/
+demo/
