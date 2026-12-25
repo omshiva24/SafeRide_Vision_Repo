@@ -6,9 +6,13 @@
 
 SafeRide Vision checks a road video from one fixed camera. It finds two-wheeler riders and people on the road, then suggests low-cost safety actions for a road engineer to confirm.
 
-- Demo video: _link will be added soon_
+- Demo video: [SafeRide_Vision_Demo_Video.mp4](submission/SafeRide_Vision_Demo_Video.mp4) (1 min 52 s)
 - Pitch deck: [SafeRide_Vision_Pitch_Deck.pptx](submission/SafeRide_Vision_Pitch_Deck.pptx)
 - Idea submission: [SafeRide_Vision_Idea_Submission.pdf](submission/SafeRide_Vision_Idea_Submission.pdf)
+
+[![Watch the demo video](assets/demo_video.jpg)](submission/SafeRide_Vision_Demo_Video.mp4)
+
+*Click the picture to open the demo video.*
 
 ![Report made by the tool for the sample junction](assets/sample_report.png)
 
@@ -84,7 +88,7 @@ The index is `80 x (share of frames with people on the road / 50%) + 20 x (share
 | `make_demo_clip.py` | Remakes the demo video clips from the dataset |
 | `notebooks/` | Training notebook for the rider model |
 | `experiments/` | Tests that did not work, kept for honesty |
-| `submission/` | Idea submission (PDF) and pitch deck |
+| `submission/` | Idea submission (PDF), pitch deck and demo video |
 
 ## Results
 
