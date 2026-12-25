@@ -12,7 +12,7 @@ SafeRide Vision checks a road video from one fixed camera. It finds two-wheeler 
 
 [![Watch the demo video](assets/demo_video.jpg)](submission/SafeRide_Vision_Demo_Video.mp4)
 
-*Click the picture to open the demo video.*
+*Click the picture to open the demo video. Frame: AI City Challenge (research use).*
 
 ![Report made by the tool for the sample junction](assets/sample_report.png)
 
@@ -39,20 +39,60 @@ The user gives a video from one fixed camera. The tool returns a one-page report
 
 ## Run it (Python 3.9+)
 
+These steps use the sample frames in this repository, so you can try everything without your own video. On Windows, type `python` instead of `python3`.
+
+**Step 1. Download, install and test**
+
 ```bash
+git clone https://github.com/omshiva24/SafeRide_Vision_Repo.git
+cd SafeRide_Vision_Repo
 pip install -r requirements.txt
 python3 run_demo.py --self-test
-python3 run_demo.py --input samples/images --site samples/site.json
 ```
 
-Open `results/report.html` to see the report. The first run downloads `yolov8n.pt` (6 MB).
+The first run downloads `yolov8n.pt` (6 MB). You should see `SELF-TEST PASSED`.
 
-**Your own video**
+![Step 1: the self-test has passed](assets/steps/1_self_test.png)
 
-1. Open `tools/mark_zone.html` in a browser, choose the video, click the corners of the road and save `site.json`.
-2. Run `python3 run_demo.py --input my_clip.mp4 --site site.json`
+**Step 2. Choose a picture or video**
 
-One frame is checked every 0.5 seconds (change it with `--every`). The marked video is saved as `results/annotated.mp4`.
+Open `tools/mark_zone.html` in a browser. Click the file button and choose a picture from `samples/images`.
+
+<img src="assets/steps/2_choose_picture.jpg" alt="Step 2: a sample picture is open in the marking page" width="640">
+
+**Step 3. Mark the road**
+
+Click the corners of the road, in order. Leave out the footpath.
+
+<img src="assets/steps/3_mark_road.jpg" alt="Step 3: the road area is marked in yellow" width="560">
+
+**Step 4. Tick what is already there and save**
+
+Tick features such as a zebra crossing or a traffic signal. This sample place has none, so nothing is ticked. Click **Save site.json**, then move the file into the project folder.
+
+<img src="assets/steps/4_save.jpg" alt="Step 4: the settings are saved as site.json" width="640">
+
+**Step 5. Run the check**
+
+```bash
+python3 run_demo.py --input samples/images --site site.json
+```
+
+![Step 5: the check has finished and shows the risk index and suggested action](assets/steps/5_run.png)
+
+**Step 6. Read the report**
+
+Open `results/report.html` in a browser.
+
+<img src="assets/steps/6_report.jpg" alt="Step 6: the site report" width="760">
+
+Some boxes are wrong or missing in this blurry footage. See [Results](#results).
+
+**Use your own video**
+
+Choose your video in step 2, then run `python3 run_demo.py --input my_clip.mp4 --site site.json`. One frame is checked every 0.5 seconds (change it with `--every`). The marked video is saved as `results/annotated.mp4`.
+
+To skip the marking steps, use the ready-made file: `--site samples/site.json`.
 
 **Repeat the demo video**
 
