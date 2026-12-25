@@ -6,13 +6,13 @@
 
 SafeRide Vision checks a road video from one fixed camera. It finds two-wheeler riders and people on the road, then suggests low-cost safety actions for a road engineer to confirm.
 
-- Demo video: [SafeRide_Vision_Demo_Video.mp4](submission/SafeRide_Vision_Demo_Video.mp4) (1 min 52 s)
-- Pitch deck: [SafeRide_Vision_Pitch_Deck.pptx](submission/SafeRide_Vision_Pitch_Deck.pptx)
-- Idea submission: [SafeRide_Vision_Idea_Submission.pdf](submission/SafeRide_Vision_Idea_Submission.pdf)
+- Demo video: [Watch in the browser](https://cdn.jsdelivr.net/gh/omshiva24/SafeRide_Vision_Repo@main/submission/SafeRide_Vision_Demo_Video.mp4) (1 min 52 s)
+- Pitch deck: [Read the PDF](submission/SafeRide_Vision_Pitch_Deck.pdf) or [download the PowerPoint file](https://github.com/omshiva24/SafeRide_Vision_Repo/raw/main/submission/SafeRide_Vision_Pitch_Deck.pptx)
+- Idea submission: [Read the PDF](submission/SafeRide_Vision_Idea_Submission.pdf)
 
-[![Watch the demo video](assets/demo_video.jpg)](submission/SafeRide_Vision_Demo_Video.mp4)
+[![Watch the demo video](assets/demo_video.jpg)](https://cdn.jsdelivr.net/gh/omshiva24/SafeRide_Vision_Repo@main/submission/SafeRide_Vision_Demo_Video.mp4)
 
-*Click the picture to open the demo video. Frame: AI City Challenge (research use).*
+*Click the picture to watch the demo video. Frame: AI City Challenge (research use).*
 
 ![Report made by the tool for the sample junction](assets/sample_report.png)
 
